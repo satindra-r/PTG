@@ -1,0 +1,4 @@
+seqnames	start	end	width	strand	protein_id	tx_id	exon_id	exon_rank	cds_ok	protein_start	protein_end
+4	55125227	55125293	67	-	LRG_1198p1	LRG_1198t1	LRG_1198t1e1	1	TRUE	1	100
+4	55121097	55121190	94	-	LRG_1198p1	LRG_1198t1	LRG_1198t1e2	2	TRUE	1	100
+4	55118662	55118800	139	-	LRG_1198p1	LRG_1198t1	LRG_1198t1e3	3	TRUE	1	100
